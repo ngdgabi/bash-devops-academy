@@ -1,0 +1,26 @@
+{
+  "academy": "Bash & DevOps CLI Academy",
+  "slug": "bash-devops-academy",
+  "mode": "prelaunch",
+  "currencies": {
+    "hu": "HUF",
+    "en": "USD",
+    "zh": "CNY"
+  },
+  "products": {
+    "pro_builder": {
+      "monthly_price_id": "price_bash-devops-academy_pro_mo",
+      "annual_price_id": "price_bash-devops-academy_pro_yr"
+    },
+    "team_academy": {
+      "monthly_price_id": "price_bash-devops-academy_team_mo",
+      "annual_price_id": "price_bash-devops-academy_team_yr",
+      "min_seats": 5
+    }
+  },
+  "promo_codes": [
+    "BASHLAUNCH25",
+    "BUDAPEST2026",
+    "NGDALLACCESS"
+  ]
+}
